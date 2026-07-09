@@ -1,0 +1,205 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+header{
+       background:#2e7d32;
+       color:white;
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       padding: 20px 40px;
+}
+nav a{
+    color:white;
+    text-dacoration:none;
+    margin: left 20px;
+    }
+    .hero{
+        height:90vh;
+        background-color: #e8f5e9;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items:center;
+        text-align:center;
+ 
+    }
+    .hero h1{
+        font: size:50px;
+        color:#2e7d32;
+        
+    
+    }
+.hero p{
+font: size 20px;
+margin: 20px 0;
+
+
+}
+.hero button{
+    padding:12px 25px;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    border: radius 5px;
+    cursor: pointer;
+    font-size:18px;
+}
+.features{
+    padding:80px 40px;
+    text-align: center;
+}
+.features h2{
+    font: size 40px;
+    color:#2e7d32;
+    margin-bottom:40px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    flex-wrap: wrap;
+}
+.card{
+    width:250px;
+    background:#f5f5f5;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px
+    rgba(0, 0, 0, 0.1);
+
+}
+.card h3{
+    color: #2e7d32;
+    margin-bottom:15px;
+}
+ .card:hover{
+    transform:translate(-8px);
+
+    transition:0.35;
+}
+footer{
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.complaint{
+    padding: 60px 20px;
+    text-align: center;
+
+}
+.complaint{
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+form{
+    max-width: 500px;
+    margin: auto;
+}
+input,
+textarea{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button{
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    .tracking {
+        text-align: center;
+        padding: 50px;
+    }
+    .tracking input{
+        padding: 10px;
+        width: 250px;
+    }
+    .tracking button{
+        padding: 10px 20px;
+        background-color: #2e7d32;
+        color: white;
+        border:none;
+        cursor: pointer;
+    }
+    .stats{
+        padding: 60px 20px;
+        text-align: center;
+        background: #f4f4f4;
+
+    .stats-container{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 30px;
+        flex-wrap: wrap;
+    }
+    .stat-box{
+        background: white;
+        padding: 25px;
+        width:220px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px
+        rgba(0, 0, 0, 0.1);
+    }
+    .stat-box h3{
+        color: #2e7d32;
+        font-size: 32px;
+    }
+    #status-result{
+        margin-top: 20px;
+        font-size: 20px;
+        color:#2e7d32;
+        font-weight: bold;
+    }
+    .About{
+        padding: 60px 20px;
+        text-align: center;
+        background: #f4f4f4;
+    }
+    .About{
+        color: #2e7d32;
+        margin-bottom: 20px;
+    }
+    .About p{
+        max-width: 700px;
+        margin: auto;
+        line-height: 1.8;
+    }
+    .contact{
+        padding: 50px;
+        text-align: center;
+    }
+    .contact h2{
+        color: #2e7d32;
+        margin-bottom: 20px;
+    }
+    .tracking{
+        padding: 50px;
+        text-align: center;
+    }
+    .tracking h2{
+        color: #2e7d32;
+        margin-bottom: 20px;
+    }
+    .tracking input{
+        width: 300px;
+        padding: 10px;
+        margin: 10px;
+    }
+    tracking button{
+        padding: 10px 20px;
+        background: #2e7d32;
+        color: #2e7d32;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    
