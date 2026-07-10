@@ -19,6 +19,7 @@ function trackcomplaint() {
            status.innerHTML =
             "Complaint Status"
                        result.innerHTML = "<h3>In Progress</h3>";
+          }
                        else if (id === "456") {
                         status.innerHTML =
                         "Complaint Status";
