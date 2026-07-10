@@ -1,45 +1,38 @@
-const form =
-document.querySelector("form");
+console.log("JavaScript Loaded");
 
-form.addEventListener("submit",function(event){
-    event.preventDefault();
-    alert("Complaint Submitted Successfully");
+function trackcomplaint() {
 
-});
-const form =
-document.querySelector("form");
-
-form.addEventListener("submit",function(event){
-    event.preventDefault();
-
-    alert("Complaint Submitted Successfully");
-
-    form.reset();
-})
-function trazckComlaint(){
-    let id =
-    document.getElementById("trackid")
-    .ariaValueMax;
-        let status =
+   const id =
+   
+    document.getElementById("trackid").value;
+        const status = 
         document.getElementById("status");
-        if(id = = = "123"){
-            statuz.innerHTML =
-            "Complaint Status: In progress";
-        } else {
-            status.innerHTML =
-            "Complaint Not Found";
-             
-        }
-    }
-    function trackcomplaint(){
-        const id =
-    document.getElementById("complaint-id").ariaValueMax;
+        const result =
+     document.getElementById("status-result");
+         
+          if (id === "") {
+            status.innerHTML = "Please Enter Complaint ID";
+            result.innerHTML = "" ;
 
-    if(id !== ""){
-        document.getElementById("status-result").innerHTML=
-        "<h3>Status: In Process</h3>";
-    }
-    }
+          }
+          else if (id === "123") {
+           status.innerHTML =
+            "Complaint Status"
+                       result.innerHTML = "<h3>In Progress</h3>";
+                       else if (id === "456") {
+                        status.innerHTML =
+                        "Complaint Status";
+                               result.innerHTML =
+                        "<h3>Resolved</h3>";
+                    }
+        else {
+            status.innerHTML =
+            "Complaint Status";
+             result.innerHTML =
+           "<h3>Complaint Not Found</h3>";
+        }
+          }
+            
     
     
     
